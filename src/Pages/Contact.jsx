@@ -14,16 +14,13 @@ function Contact() {
     message: ''
   });
 
-
   // Handle Input Changes
   const handleChange = (e) => {
     setFormData({
       ...formData,
       [e.target.name]: e.target.value
     });
-
   };
-
 
   // Handle Form Submission
   const handleSubmit = (e) => {
@@ -34,7 +31,6 @@ function Contact() {
       email: '',
       message: ''
     });
-
   };
 
 
@@ -87,40 +83,28 @@ function Contact() {
             </form>
           </div>
 
-
-
-
           {/* RIGHT SIDE - GOOGLE MAP */}
 
           <div className="bg-white p-3 rounded-2xl border border-[#EDE5DB] shadow-sm">
-
             <iframe title="Bun Theory Location " src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3889.1650671465864!2d77.63967417607998!3d12.897105287411902!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1587f38f672d%3A0xb9b37ba3b8dccb5e!2sTHE%20BURGER%20THEORY!5e0!3m2!1sen!2sin!4v1795800794602!5m2!1sen!2sin" width="100%" height="100%" className="rounded-xl" style={{ border: 0 }}
               allowFullScreen loading="lazy" referrerPolicy="strict-origin-when-cross-origin" />
           </div>
 
         </div>
 
-
-
-
         {/* BOTTOM CONTACT INFORMATION */}
-
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8 mt-12 pt-10 border-t border-[#E5DDD3]">
 
-
           {/* PHONE */}
-
           <div className="flex items-center justify-center gap-4">
             <div className="bg-[#EDE2D4] p-4 rounded-full">
               <FaPhoneAlt className="text-[#A87950] text-lg" />
             </div>
-
             <div>
               <h4 className="font-semibold text-[#211A16]"> Phone </h4>
               <p className="text-sm text-gray-500 mt-1">+91 98765 43210</p>
             </div>
           </div>
-
           {/* EMAIL */}
 
           <div className="flex items-center justify-center gap-4">
@@ -132,7 +116,6 @@ function Contact() {
               <p className="text-sm text-gray-500 mt-1"> hello@buntheory.com </p>
             </div>
           </div>
-
           {/* LOCATION */}
 
           <div className="flex items-center justify-center gap-4">
@@ -145,7 +128,6 @@ function Contact() {
             </div>
           </div>
           {/* Instagram */}
-
           <a href='https://www.instagram.com/' target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-4 cursor-pointer">
             <div className="flex items-center justify-center gap-4">
               <div className="bg-[#EDE2D4] p-4 rounded-full">
@@ -158,10 +140,7 @@ function Contact() {
             </div>
 
           </a>
-
           {/* Twitter */}
-
-
           <a href='https://x.com/' target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-4 cursor-pointer">
             <div className="flex items-center justify-center gap-4">
               <div className="bg-[#EDE2D4] p-4 rounded-full">
