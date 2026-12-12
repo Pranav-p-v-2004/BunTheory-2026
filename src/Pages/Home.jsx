@@ -2,42 +2,45 @@ import React from "react";
 import { Link } from "react-router-dom";
 import { FiArrowRight } from "react-icons/fi";
 import { FaStar } from "react-icons/fa";
+import cardnew from "../assets/images/cardnew.png";
+import burger1 from "../assets/images/burger1.png";
+import card3 from "../assets/images/card3.png";
+import card4 from "../assets/images/card4.png";
+
 
 function Home() {
 
     // Popular Burgers
 
-    const burgers = [
-        {
-            id: 1,
-            name: "Classic Cheeseburger",
-            description: "A juicy grilled beef patty with melted cheddar and fresh vegetables.",
-            price: 199,
-            rating: 4.8,
-            reviews: 320,
-            image: "src/assets/images/cardnew.png"
-        },
-        {
-            id: 2,
-            name: "Double Smash Burger",
-            description: "Two smashed beef patties, extra cheese and our signature sauce.",
-            price: 299,
-            rating: 4.9,
-            reviews: 540,
-            image: "src/assets/images/card4.png"
-        },
-        {
-            id: 3,
-            name: "Chicken Crispy Burger",
-            description: "Crispy fried chicken with fresh lettuce and creamy house sauce.",
-            price: 179,
-            rating: 4.7,
-            reviews: 410,
-           image: "src/assets/images/card3.png"
-
-
-        }
-    ];
+  const burgers = [
+    {
+        id: 1,
+        name: "Classic Cheeseburger",
+        description: "A juicy grilled beef patty with melted cheddar and fresh vegetables.",
+        price: 199,
+        rating: 4.8,
+        reviews: 320,
+        image: cardnew
+    },
+    {
+        id: 2,
+        name: "Double Smash Burger",
+        description: "Two smashed beef patties, extra cheese and our signature sauce.",
+        price: 299,
+        rating: 4.9,
+        reviews: 540,
+        image: card4
+    },
+    {
+        id: 3,
+        name: "Chicken Crispy Burger",
+        description: "Crispy fried chicken with fresh lettuce and creamy house sauce.",
+        price: 179,
+        rating: 4.7,
+        reviews: 410,
+        image: card3
+    }
+];
 
     // Customer Reviews
 
