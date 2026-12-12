@@ -97,7 +97,7 @@ function Home() {
                     {/* Hero Image */}
                     <div className="relative h-[320px] sm:h-[400px] md:h-[460px]">
                         <img
-                           src="src/assets/images/burger1.png"
+                           src="burger1"
                             alt="Premium handcrafted burger"
                             onError={handleImageError}
                             className="w-full h-full object-cover rounded-3xl hover:scale-[1.02] transition-transform duration-500"/>
