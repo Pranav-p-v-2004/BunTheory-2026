@@ -132,11 +132,6 @@ function Checkout() {
     return <EmptyCart />;
 
   }
-
-  // =====================================
-  // MAIN CHECKOUT PAGE
-  // =====================================
-
   return (
     <div className="min-h-screen bg-[#FAF7F2] py-12 px-5">
       <div className="max-w-[1200px] mx-auto">
@@ -147,10 +142,8 @@ function Checkout() {
           <h1 className="text-4xl md:text-5xl font-serif font-bold text-[#211A16]"> Checkout</h1>
           <p className="text-gray-500 mt-3">Just a few details before your delicious order arrives. </p>
         </div>
-
         <form onSubmit={handlePlaceOrder}>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
-
             {/* DELIVERY DETAILS */}
             <div className="bg-white rounded-3xl p-7 md:p-9 border border-[#EDE5DB] shadow-sm">
               <div className="flex items-center gap-4 mb-9">
